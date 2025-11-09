@@ -1,0 +1,5 @@
+{
+  "name": "Mandala Art Generator",
+  "description": "An interactive web application that allows users to create beautiful, symmetrical mandala patterns by drawing with their mouse. Features customizable segments, brush size, and opacity for a unique artistic experience.",
+  "requestFramePermissions": []
+}
